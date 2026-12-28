@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Phone BT Remote</string>
+
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_starting">Registering HID…</string>
+    <string name="status_waiting_for_tv">Disconnected · Ready to connect</string>
+    <string name="status_connecting">Connecting to %1$s…</string>
+    <string name="status_connected_to">HID Connected · %1$s</string>
+
+    <string name="label_paired_devices">Paired Devices</string>
+    <string name="label_no_paired_devices">No paired devices found</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_connect_tv">Connect to TV</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="btn_make_discoverable">Make Discoverable</string>
+    <string name="btn_test_wiggle">Test Cursor</string>
+    <string name="btn_left_click">Left Click</string>
+    <string name="btn_right_click">Right Click</string>
+    <string name="btn_keyboard">Keyboard</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_ok">OK</string>
+
+    <string name="cd_dpad_up">D-Pad Up</string>
+    <string name="cd_dpad_down">D-Pad Down</string>
+    <string name="cd_dpad_left">D-Pad Left</string>
+    <string name="cd_dpad_right">D-Pad Right</string>
+    <string name="cd_dpad_ok">OK / Select</string>
+
+    <string name="trackpad_hint_title">TOUCH TRACKPAD</string>
+    <string name="trackpad_hint_subtitle">Drag to move · Tap to click\n2-finger drag to scroll · 2-finger tap = Right Click</string>
+
+    <string name="keyboard_input_hint">Type here to send text to TV…</string>
+    <string name="btn_send_enter">Send Enter</string>
+    <string name="btn_backspace">Backspace</string>
+    <string name="btn_clear_box">Clear Box</string>
+
+    <string name="notification_channel_name">Bluetooth HID Service</string>
+    <string name="notification_channel_desc">Keeps the Bluetooth mouse &amp; keyboard connection active for your TV.</string>
+    <string name="action_stop_service">Stop</string>
+
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_settings">Open Settings</string>
+    <string name="dialog_permission_title">Bluetooth Permissions Needed</string>
+    <string name="dialog_permission_message">Please allow Bluetooth Nearby Devices permissions in App Settings so your phone can act as a wireless mouse and keyboard for your TV.</string>
+
+    <string name="toast_discoverable_enabled">Phone is discoverable for %1$d seconds. Pair from your Haier TV.</string>
+    <string name="toast_discoverable_cancelled">Discoverability request cancelled.</string>
+    <string name="toast_select_device_first">Select a paired TV device first (or tap Make Discoverable).</string>
+    <string name="toast_connect_initiated">Connecting HID profile to %1$s…</string>
+    <string name="toast_connect_failed">Could not initiate HID connect to %1$s. Ensure TV Bluetooth is on.</string>
+    <string name="toast_wiggle_sent">Sent cursor wiggle (dx=20, dy=20)</string>
+    <string name="toast_wiggle_failed">Cursor wiggle failed — verify state is HID Connected.</string>
+    <string name="toast_bt_required">Bluetooth must be turned on to connect to your TV.</string>
+
+    <string name="error_no_bluetooth">Bluetooth is not available on this device.</string>
+    <string name="error_bluetooth_disabled">Bluetooth is turned off.</string>
+    <string name="error_permission_required">Bluetooth permission required.</string>
+    <string name="error_hid_unsupported">Bluetooth HID Device profile is not supported.</string>
+    <string name="error_register_failed">Failed to register HID profile.</string>
+    <string name="unknown_device">TV</string>
+
+    <string name="key_esc">Esc</string>
+    <string name="key_tab">Tab</string>
+    <string name="key_del">Del</string>
+</resources>
